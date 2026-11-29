@@ -5540,11 +5540,6 @@ dependencies = [
 ]
 
 [[patch.unused]]
-name = "block"
-version = "0.1.6"
-source = "git+https://github.com/Dicklesworthstone/rust-block?rev=b39ae859d1ee8e8cb5eef6a516471f1578d26b96#b39ae859d1ee8e8cb5eef6a516471f1578d26b96"
-
-[[patch.unused]]
 name = "homedir"
 version = "0.3.6"
 source = "git+https://github.com/water-rs/homedir?branch=windows-0.62-signed#96acedd99da78b4159bfc3b58058ed217f9c17d5"

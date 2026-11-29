@@ -81,7 +81,6 @@ harness = false
 [patch.crates-io]
 waterui-payment-button = { path = "." }
 
-block = { git = "https://github.com/Dicklesworthstone/rust-block", rev = "b39ae859d1ee8e8cb5eef6a516471f1578d26b96" }
 suiteki = { git = "https://github.com/water-rs/suiteki", branch = "main" }
 nami = { git = "https://github.com/water-rs/nami", branch = "main" }
 nami-core = { git = "https://github.com/water-rs/nami", branch = "main" }
